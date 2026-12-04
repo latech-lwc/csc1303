@@ -16,9 +16,15 @@ Most of the software has already been setup for you. All you need to do is conne
     - Micro SD (In components bag)
     - Mouse
 
-2. Connect the **Mouse** to the **Raspberry Pi 400** using a USB Type A port on the Raspberry Pi 400.
+2. In this step, we insert the **Micro SD** card into the **Raspberry Pi 400**. The Micro SD card holds the Pi's operating system and software, so the Pi must have the correct card before you power it on.
 
-2. In this step, we connect the **Monitor** to the **Raspberry Pi 400** using the HDMI connection.
+    a. Check the Micro SD card slot on the back of the Raspberry Pi 400. If a card is already in the slot, remove it and set it aside. It does not have the software you need for this course.
+
+    b. Take the **Micro SD** card from the components bag and gently push it into the slot until it is fully seated.
+
+3. Connect the **Mouse** to the **Raspberry Pi 400** using a USB Type A port on the Raspberry Pi 400.
+
+4. In this step, we connect the **Monitor** to the **Raspberry Pi 400** using the HDMI connection.
 
     a. Combine the **HDMI to Mini HDMI Cable** with the **Micro HDMI Adapter** to get a resulting cable with a mini hdmi connection on one end, and a micro hdmi connection on the other end. Note that micro is smaller than mini.
 
@@ -26,16 +32,16 @@ Most of the software has already been setup for you. All you need to do is conne
 
     c. Connect the micro HDMI connection to either output on the Raspberry Pi 400.
 
-3. In this step, we connect Power cable to the portable monitor.
+5. In this step, we connect Power cable to the portable monitor.
 
     a. Connect the **USB Type C to USB Type A Cable** to the monitor via the **Type C** port on the monitor.
 
     b. Connect the other end of the **USB Type C to USB Type A** cable to the **Power Adapter Brick**.
 
-4. In this step, we connect power to the Raspberry Pi.
+6. In this step, we connect power to the Raspberry Pi.
 
     a. Connect the **USB Type C to USB Type C Cable** to the Raspberry Pi via the **Type C** port on the Raspberry Pi.
 
     b. Connect the other end of the **USB Type C to USB Type C** cable to the **Power Adapter Brick**.
 
-5. Plug the **Power Adapter Brick** into a socket. The Pi should boot automatically. Give it time.
+7. Plug the **Power Adapter Brick** into a socket. The Pi should boot automatically. Give it time.
