@@ -2,4 +2,34 @@
 title: Connect to the Internet
 ---
 
-There are instructions on the Desktop on how to connect the Raspberry Pi to the LaTechWPA2 network using your credentials. Follow those instructions.
+Your Raspberry Pi needs an internet connection for many of the activities in this course. Complete the steps that follow to connect it to the **LaTechWPA2** network using your Louisiana Tech credentials. These instructions are for the 2025-2026 Living with Cyber Raspberry Pi kit.
+
+1. Click the **Wi-Fi/network icon** in the top right corner of the screen.
+
+2. If you cannot see any wireless networks, select **Turn on Wireless LAN**. After a few seconds, a list of available Wi-Fi networks should appear.
+
+3. Select **LaTechWPA2** from the list of available networks. A window will open that lets you choose the settings for your connection.
+
+4. Make sure the settings in that window match the table below.
+
+    | Setting | Value |
+    |---------|-------|
+    | Wi-Fi security | Leave as **WPA & WPA2 Enterprise** |
+    | Authentication | **Protected EAP (PEAP)** |
+    | Anonymous identity | Leave blank |
+    | Domain | Leave blank |
+    | CA certificate | Leave as **(None)**, then check **No CA certificate is required** |
+    | PEAP version | Leave as **Automatic** |
+    | Inner authentication | Leave as **MSCHAPv2** |
+    | Username | Your Tech username (for example, `abc123`) |
+    | Password | Your Tech email password |
+
+5. Click **Connect**.
+
+    After a few seconds, the network icon in the top right corner of the screen should change to show that you are connected to a Wi-Fi network.
+
+6. Confirm that the connection works by opening a website. Select **Menu → Internet → Firefox**, then go to [google.com](https://www.google.com).
+
+::: {.callout-warning}
+If the connection fails, open the network settings again and check that every setting matches the table above. A mistyped username or password is the most common problem.
+:::
